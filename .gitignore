@@ -1,0 +1,8 @@
+# executabilele compilate (se trimite doar codul sursa)
+*
+!*/
+!*.c
+!*.h
+!*.md
+!.gitignore
+!.gitattributes
